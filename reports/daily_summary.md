@@ -1,29 +1,31 @@
 # Daily summary
 
-Generated: 2026-12-04 05:15 UTC. Synthetic sample invoices (demo data only).
+Generated: 2026-12-05 13:22 UTC. Synthetic sample invoices (demo data only).
 
 | Metric | Value |
 |---|---|
 | Invoices processed | 8 |
-| Passed validation | 5 |
-| Failed validation | 3 |
-| UBL XML files generated | 5 |
+| Passed validation | 6 |
+| Failed validation | 2 |
+| UBL XML files generated | 6 |
 
 ## Most common rule failures
 
 | Rule | Times failed |
 |---|---|
-| R11 | 3 |
+| R08 | 1 |
+| R09 | 1 |
+| R11 | 1 |
 
 ## Per-invoice results
 
 | Invoice | Result | Rules failed |
 |---|---|---|
-| INV-20261204-001 | PASS | - |
-| INV-20261204-002 | FAIL | R11 |
-| INV-20261204-003 | PASS | - |
-| INV-20261204-004 | PASS | - |
-| INV-20261204-005 | PASS | - |
-| INV-20261204-006 | FAIL | R11 |
-| INV-20261204-007 | FAIL | R11 |
-| INV-20261204-008 | PASS | - |
+| INV-20261205-001 | PASS | - |
+| INV-20261205-002 | FAIL | R11 |
+| INV-20261205-003 | PASS | - |
+| INV-20261205-004 | PASS | - |
+| INV-20261205-005 | PASS | - |
+| INV-20261205-006 | PASS | - |
+| INV-20261205-007 | PASS | - |
+| INV-20261205-008 | FAIL | R08,R09 |
