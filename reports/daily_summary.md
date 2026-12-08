@@ -1,6 +1,6 @@
 # Daily summary
 
-Generated: 2026-12-07 15:24 UTC. Synthetic sample invoices (demo data only).
+Generated: 2026-12-08 15:31 UTC. Synthetic sample invoices (demo data only).
 
 | Metric | Value |
 |---|---|
@@ -13,18 +13,19 @@ Generated: 2026-12-07 15:24 UTC. Synthetic sample invoices (demo data only).
 
 | Rule | Times failed |
 |---|---|
-| R11 | 3 |
-| R10 | 2 |
+| R02 | 2 |
+| R10 | 1 |
+| R11 | 1 |
 
 ## Per-invoice results
 
 | Invoice | Result | Rules failed |
 |---|---|---|
-| INV-20261207-001 | PASS | - |
-| INV-20261207-002 | PASS | - |
-| INV-20261207-003 | PASS | - |
-| INV-20261207-004 | PASS | - |
-| INV-20261207-005 | FAIL | R10,R11 |
-| INV-20261207-006 | PASS | - |
-| INV-20261207-007 | FAIL | R11 |
-| INV-20261207-008 | FAIL | R10,R11 |
+| INV-20261208-001 | PASS | - |
+| INV-20261208-002 | PASS | - |
+| INV-20261208-003 | PASS | - |
+| INV-20261208-004 | PASS | - |
+| INV-20261208-005 | FAIL | R10,R11 |
+| INV-20261208-006 | FAIL | R02 |
+| INV-20261208-007 | PASS | - |
+| INV-20261208-008 | FAIL | R02 |
